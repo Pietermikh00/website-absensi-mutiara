@@ -1,3 +1,35 @@
+# Website Absensi — PT Mutiara Jaya Express (versi revisi)
+
+Aplikasi web absensi karyawan (Laravel 11 + SQLite + Vite/Tailwind v4). Sisi **Admin** & **Karyawan**.
+
+> 🤖 Buka dengan **Claude Code**? Baca `CLAUDE.md` — sudah berisi konteks project, aturan, dan perintah lengkap.
+
+## ⚡ Setup cepat (laptop baru)
+Butuh `php` 8.2+, `composer`, `node`/`npm` di PATH. Jalankan dari root project:
+
+```bash
+composer install
+cp .env.example .env                                    # PowerShell: Copy-Item .env.example .env
+php -c php.ini artisan key:generate
+php -c php.ini artisan migrate --seed                   # tabel + akun dasar
+php -c php.ini artisan db:seed --class=DummyDataSeeder --force   # data dummy (12 karyawan + riwayat absen)
+php -c php.ini artisan storage:link                     # supaya foto absensi tampil
+npm install && npm run build
+php -c php.ini artisan serve --port=8000                # buka http://127.0.0.1:8000
+```
+
+**Login (Nomor Telepon + Password):**
+| Peran | Nomor Telepon | Password |
+|---|---|---|
+| Admin | `081234567890` | `password` |
+| Karyawan | `082123457512` | `password` |
+
+**Verify sebelum "selesai":** `php -c php.ini artisan test`
+
+Detail perubahan dari versi asli → `CATATAN-PERUBAHAN.md`. Spesifikasi → `docs/SRS.md`.
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
