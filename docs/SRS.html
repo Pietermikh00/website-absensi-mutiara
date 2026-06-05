@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>SRS - Sistem Absensi PT Mutiara Jaya Express</title>
+<style>
+    body { font-family: "Times New Roman", Times, serif; color:#000; margin:40px; line-height:1.4; }
+    h2 { text-align:center; font-size:14pt; margin-bottom:4px; }
+    p.sub { text-align:center; margin-top:0; font-size:11pt; }
+    h3 { font-size:12pt; margin:24px 0 6px; border-left:5px solid #444; padding-left:8px; }
+    table { border-collapse:collapse; width:100%; margin-top:6px; font-size:11pt; }
+    th, td { border:1px solid #000; padding:6px 8px; vertical-align:top; }
+    th { background:#d9d9d9; text-align:center; font-weight:bold; }
+    td.c { text-align:center; white-space:nowrap; }
+    .fitur { white-space:nowrap; }
+    i { font-style:italic; }
+    @media print { body { margin:12mm; } h3 { page-break-after:avoid; } }
+</style>
+</head>
+<body>
+<h2>SOFTWARE REQUIREMENTS SPECIFICATION (SRS)</h2>
+<p class="sub">Sistem Absensi PT Mutiara Jaya Express</p>
+
+<h3>B.1 &nbsp; Umum (Admin &amp; Karyawan)</h3>
+<table>
+    <thead>
+        <tr>
+            <th style="width:6%">No</th>
+            <th style="width:18%">Fitur</th>
+            <th style="width:15%">SRS-ID</th>
+            <th>Keterangan</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="c">1</td><td class="fitur">Autentikasi</td><td class="c">SRS-UMM-001</td><td>Aplikasi memiliki sistem autentikasi yang memungkinkan pengguna masuk menggunakan <i>nomor telepon</i> dan <i>password</i>.</td></tr>
+        <tr><td class="c">2</td><td class="fitur">Autentikasi</td><td class="c">SRS-UMM-002</td><td>Aplikasi membatasi proses masuk hanya untuk akun berstatus aktif dan mengarahkan pengguna sesuai perannya (<i>admin</i> atau karyawan).</td></tr>
+        <tr><td class="c">3</td><td class="fitur">Autentikasi</td><td class="c">SRS-UMM-003</td><td>Aplikasi memiliki sistem <i>logout</i> yang memungkinkan pengguna keluar dari aplikasi dan mengakhiri sesi.</td></tr>
+    </tbody>
+</table>
+
+<h3>B.2 &nbsp; Sisi Admin</h3>
+<table>
+    <thead>
+        <tr>
+            <th style="width:6%">No</th>
+            <th style="width:18%">Fitur</th>
+            <th style="width:15%">SRS-ID</th>
+            <th>Keterangan</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="c">1</td><td class="fitur">Dashboard</td><td class="c">SRS-ADM-001</td><td>Aplikasi menampilkan <i>dashboard</i> admin berisi statistik kehadiran hari ini (hadir, terlambat, dan izin menunggu) yang diperbarui secara otomatis.</td></tr>
+        <tr><td class="c">2</td><td class="fitur">Manajemen Karyawan</td><td class="c">SRS-ADM-002</td><td>Aplikasi menampilkan daftar seluruh data karyawan kepada admin.</td></tr>
+        <tr><td class="c">3</td><td class="fitur">Manajemen Karyawan</td><td class="c">SRS-ADM-003</td><td>Aplikasi memungkinkan admin untuk menambah data karyawan dengan posisi yang diisi secara manual.</td></tr>
+        <tr><td class="c">4</td><td class="fitur">Manajemen Karyawan</td><td class="c">SRS-ADM-004</td><td>Aplikasi memungkinkan admin untuk menyunting data karyawan yang telah tersimpan.</td></tr>
+        <tr><td class="c">5</td><td class="fitur">Manajemen Karyawan</td><td class="c">SRS-ADM-005</td><td>Aplikasi menampilkan detail karyawan beserta sisa kuota cuti tahunannya.</td></tr>
+        <tr><td class="c">6</td><td class="fitur">Manajemen Karyawan</td><td class="c">SRS-ADM-006</td><td>Aplikasi memungkinkan admin untuk menghapus data karyawan.</td></tr>
+        <tr><td class="c">7</td><td class="fitur">Monitoring</td><td class="c">SRS-ADM-007</td><td>Aplikasi menampilkan monitor kehadiran <i>real-time</i> hari ini berisi status, jam masuk/keluar, foto, dan lokasi absensi karyawan.</td></tr>
+        <tr><td class="c">8</td><td class="fitur">Manajemen Izin/Cuti</td><td class="c">SRS-ADM-008</td><td>Aplikasi memungkinkan admin untuk menyetujui atau menolak pengajuan izin/cuti karyawan.</td></tr>
+        <tr><td class="c">9</td><td class="fitur">Manajemen Izin/Cuti</td><td class="c">SRS-ADM-009</td><td>Aplikasi memungkinkan admin untuk menyetujui atau menolak permintaan pembatalan izin/cuti.</td></tr>
+        <tr><td class="c">10</td><td class="fitur">Laporan</td><td class="c">SRS-ADM-010</td><td>Aplikasi memungkinkan admin untuk mengekspor laporan kehadiran dan rekap izin/cuti per periode dalam bentuk berkas <i>Excel</i>.</td></tr>
+        <tr><td class="c">11</td><td class="fitur">Pengaturan</td><td class="c">SRS-ADM-011</td><td>Aplikasi memungkinkan admin untuk mengelola lokasi kantor (tambah, sunting, hapus) beserta titik koordinat dan radius absensi.</td></tr>
+    </tbody>
+</table>
+
+<h3>B.3 &nbsp; Sisi Karyawan</h3>
+<table>
+    <thead>
+        <tr>
+            <th style="width:6%">No</th>
+            <th style="width:18%">Fitur</th>
+            <th style="width:15%">SRS-ID</th>
+            <th>Keterangan</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td class="c">1</td><td class="fitur">Absensi</td><td class="c">SRS-KRY-001</td><td>Aplikasi memungkinkan karyawan untuk melakukan <i>clock in</i> dengan mengambil foto melalui kamera dan merekam lokasi GPS yang divalidasi terhadap radius kantor.</td></tr>
+        <tr><td class="c">2</td><td class="fitur">Absensi</td><td class="c">SRS-KRY-002</td><td>Aplikasi memungkinkan karyawan untuk melakukan <i>clock out</i> dengan mengambil foto dan merekam lokasi GPS.</td></tr>
+        <tr><td class="c">3</td><td class="fitur">Absensi</td><td class="c">SRS-KRY-003</td><td>Aplikasi memungkinkan karyawan untuk menambahkan catatan harian (<i>notes</i>) pada absensinya.</td></tr>
+        <tr><td class="c">4</td><td class="fitur">Riwayat Absensi</td><td class="c">SRS-KRY-004</td><td>Aplikasi menampilkan riwayat absensi karyawan yang dapat ditelusuri per bulan.</td></tr>
+        <tr><td class="c">5</td><td class="fitur">Riwayat Absensi</td><td class="c">SRS-KRY-005</td><td>Aplikasi memungkinkan karyawan untuk mengunduh slip kehadiran dalam bentuk berkas <i>Excel</i>.</td></tr>
+        <tr><td class="c">6</td><td class="fitur">Manajemen Izin/Cuti</td><td class="c">SRS-KRY-006</td><td>Aplikasi memungkinkan karyawan untuk mengajukan izin/cuti berbagai jenis disertai tanda tangan digital dan dokumen pendukung.</td></tr>
+        <tr><td class="c">7</td><td class="fitur">Manajemen Izin/Cuti</td><td class="c">SRS-KRY-007</td><td>Aplikasi menampilkan daftar dan status pengajuan izin/cuti milik karyawan.</td></tr>
+        <tr><td class="c">8</td><td class="fitur">Manajemen Izin/Cuti</td><td class="c">SRS-KRY-008</td><td>Aplikasi memungkinkan karyawan untuk membatalkan atau menghapus pengajuan izin/cuti.</td></tr>
+        <tr><td class="c">9</td><td class="fitur">Profil &amp; Keamanan</td><td class="c">SRS-KRY-009</td><td>Aplikasi menampilkan informasi pribadi karyawan secara hanya-baca (<i>read-only</i>).</td></tr>
+        <tr><td class="c">10</td><td class="fitur">Profil &amp; Keamanan</td><td class="c">SRS-KRY-010</td><td>Aplikasi memungkinkan karyawan untuk memperbarui <i>password</i> akunnya sendiri.</td></tr>
+    </tbody>
+</table>
+</body>
+</html>
